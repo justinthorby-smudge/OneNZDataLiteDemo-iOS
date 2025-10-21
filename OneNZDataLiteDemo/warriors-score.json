@@ -1,0 +1,98 @@
+[
+  {
+    "half": 1,
+    "remainingTimeInHalf": 2381,
+    "score": {
+      "warriors": 0,
+      "titans": 2
+    }
+  },
+  {
+    "half": 1,
+    "remainingTimeInHalf": 1847,
+    "score": {
+      "warriors": 2,
+      "titans": 8
+    }
+  },
+  {
+    "half": 1,
+    "remainingTimeInHalf": 1334,
+    "score": {
+      "warriors": 4,
+      "titans": 12
+    }
+  },
+  {
+    "half": 1,
+    "remainingTimeInHalf": 965,
+    "score": {
+      "warriors": 7,
+      "titans": 15
+    }
+  },
+  {
+    "half": 1,
+    "remainingTimeInHalf": 541,
+    "score": {
+      "warriors": 9,
+      "titans": 18
+    }
+  },
+  {
+    "half": 1,
+    "remainingTimeInHalf": 152,
+    "score": {
+      "warriors": 12,
+      "titans": 20
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 2196,
+    "score": {
+      "warriors": 16,
+      "titans": 21
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 1762,
+    "score": {
+      "warriors": 21,
+      "titans": 23
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 1293,
+    "score": {
+      "warriors": 26,
+      "titans": 24
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 851,
+    "score": {
+      "warriors": 30,
+      "titans": 25
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 417,
+    "score": {
+      "warriors": 33,
+      "titans": 26
+    }
+  },
+  {
+    "half": 2,
+    "remainingTimeInHalf": 0,
+    "score": {
+      "warriors": 35,
+      "titans": 26
+    }
+  }
+]
